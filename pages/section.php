@@ -84,7 +84,7 @@
             
             <div class="border border-3 border-dark bg-light d-flex justify-content-between align-items-center p-3 m-5 rounded shadow">
                 <table class="table">
-                    <thead>
+                    <thead class="table-dark">
                         <tr class="text-center">
                             <th scope="col">#</th>
                             <th scope="col">Section</th>
